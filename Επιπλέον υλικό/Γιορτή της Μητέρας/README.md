@@ -1,1 +1,3 @@
-https://github.com/MariosMpalas/AUTh-Informatics-Thesis/blob/main/%CE%95%CF%80%CE%B9%CF%80%CE%BB%CE%AD%CE%BF%CE%BD%20%CF%85%CE%BB%CE%B9%CE%BA%CF%8C/%CE%93%CE%B9%CE%BF%CF%81%CF%84%CE%AE%20%CF%84%CE%B7%CF%82%20%CE%9C%CE%B7%CF%84%CE%AD%CF%81%CE%B1%CF%82/%CE%93%CE%B9%CE%BF%CF%81%CF%84%CE%AE%20%CF%84%CE%B7%CF%82%20%CE%9C%CE%B7%CF%84%CE%AD%CF%81%CE%B1%CF%82%20-%20%CE%9B%CE%AD%CE%BE%CE%B7%20%CE%9C%CE%97%CE%A4%CE%95%CE%A1%CE%91.png?raw=true
+![Γιορτή της Μητέρας - Λέξη ΜΗΤΕΡΑ](Γιορτή της Μητέρας - Λέξη ΜΗΤΕΡΑ.png)
+
+![Γιορτή της Μητέρας - Γάτα.png](Γιορτή της Μητέρας Γάτα.png)
